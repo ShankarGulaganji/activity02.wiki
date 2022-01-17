@@ -1,0 +1,86 @@
+**1. Problem Definition**
+
+----
+
+* **Need Statement**:
+
+              //The owner needs to tell that the customer wants a machine like who wants to learn to play table tennis without coach he/she have to practice alone by using the "Table Tennis Automatic Launcher Machine". So  the owner needs to tell that I need "Automatic Table Tennis Launcher Machine". //
+
+
+----
+
+
+**1.1) Questions And Answers**
+
+---- 
+                        Table 1.1
+| SI.no | Questions | Answer | Objective/Function/Constraints |
+| 01. | Should the machine be automatic or manual | The machine should be the automatic | Objective |
+| 02. | Machine user should be friendly | Yes | Objective | 
+| 03. | Machine should be portable or fixed | Machine should be portable | Objective |
+| 04. | Coast of the machine | Within 4000rs | Constraints |
+| 05. | What should be the size of the machine | it is 4*3(feet) | Constraints |
+| 06. | On what will it works |  EV | Constraints |
+| 07. | How much ball it contains in the container | Maximum 8 to 10 | Objective |
+| 08. | What type of the indicator wants when balls over in the container | Buzzer/Red light | Function |
+| 09. | what should be the weight of the machine | It should be less than 4kg | Constraints |
+| 10. | What should be the color of the machine | It should be the multicolor | Constraints |
+                                   
+
+----
+
+**1.2) Basic Survey And Requirements **
+
+----
+         Table 1.2
+| SI.no | Observation | Requirements |
+| 01. | Weight of the machine | It should be carried and transportable |
+| 02. | No. of Operations | The machine should work for 10 times |
+| 03. | Cost of the machine | Machine can be prepared by less budget |
+| 04. | No. of balls throughs | The machine should be through 5 Balls per minute |
+| 05. | Materials to be used | Light weighted and Non-toxic materials |
+
+
+----
+
+
+**1.3) Identifying Clients Objectives **
+
+----
+       Table 1.3
+| SI.no | Objectives |
+| 01. | The machine should be automatic | 
+| 02. | It should be friendly |
+| 03. | The machine should be easily carried and transportable |
+
+
+----
+
+
+**1.4) Identifying Constraints** 
+
+----
+      Table 1.4
+| SI.no | Constraints |
+| 01. | Machine should be less weighted | 
+| 02. | Size of the machine should be 4*3(feet) |
+| 03. |  Cost of the machine should be within 4000rs |
+| 04. | The should work for continuously | 
+| 05. | The machine should be throughs 5 balls per/min |
+| 06. | Maximum weight of machine should be less than 4kg |
+| 07. | It must be made of non-poisonous or non-toxic materials |
+
+
+----
+
+**1.5) Establish Functions** 
+
+----
+    Table 1.5
+| SI.no | Functions |
+| 01. | Indicate the process when ball is overed |
+| 02. | Machine can through the ball with different speed |
+| 03. | Machine can detect the different angles |
+
+----
+
