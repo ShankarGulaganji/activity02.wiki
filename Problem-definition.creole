@@ -25,11 +25,17 @@
 | 08. | What type of the indicator wants when balls over in the container | Buzzer/Red light | Function |
 | 09. | What should be the weight of the machine | It should be less than 4kg | Constraints |
 | 10. | What should be the color of the machine | It should be the multicolor | Constraints |
-| 11. | What is the distance of the ball will launch | It should be launch 5 to 10 meter | Constraints |
+| 11. | What is the distance of the ball will launch | It should be launch 5 to 10 meter | Function |
 | 12. | Ball will launch in different angles and different pitches or not | Yes, the ball will launch in different angles and different pitches | Function | 
+| 13. | Does it shows the rotation speed | Yes it wills show | Function |
 
-{{{Problem Definition}}}
-  "The machine will be semi-automatic table tennis launcher machine. Machine will be used friendly and it should be transportable. The machine should cost up to 4000rs and it also launch the ball in different angles and different pitches and it also involve the sensor why because it should also indicate the when ball is overed."                                    
+----
+
+* ** {{{Problem Definition 1.1}}}**
+
+----
+
+ "The machine will be semi-automatic table tennis launcher machine. Machine will be used friendly and it should be transportable. The machine should cost up to 4000rs and it also launch the ball in different angles and different pitches and it also involve the sensor why because it should also indicate the when ball is overed."                                    
 
 ----
 
@@ -43,8 +49,13 @@
 | 03. | Cost of the machine | Machine can be prepared by less budget |
 | 04. | No. of balls throughs | The machine should be through 5 Balls per minute |
 | 05. | Materials to be used | Light weighted and Non-toxic materials |
+
+----
  
-{{{Problem definition 1.2}}}
+*  **{{{Problem definition 1.2}}}
+
+----
+
 Design of the semi-automatic table tennis launcher machine will be transportable and  it is eco-friendly, it will work for 10 times and the machine will cost up to 4000rs and it will throughs 5 balls per minutes. Machine should be done by lighted weighted non-toxic materials.
 
 ----
@@ -55,10 +66,17 @@ Design of the semi-automatic table tennis launcher machine will be transportable
 ----
        Table 1.3
 | SI.no | Objectives |
-| 01. | The machine should be automatic | 
-| 02. | It should be friendly |
+| 01. | The machine should be semi-automatic | 
+| 02. | It should be eco-friendly |
 | 03. | The machine should be easily carried and transportable |
-| 04. | Launching distance of the ball should be 5 to 10 meters |
+
+----
+
+* **{{{Problem definition 1.3}}}** 
+
+----
+
+ The machine should be semi-automatic and it is eco-friendly and also the machine can be carried and transportable. 
 
 ----
 
@@ -76,6 +94,13 @@ Design of the semi-automatic table tennis launcher machine will be transportable
 | 06. | Maximum weight of machine should be less than 4kg |
 | 07. | It must be made of non-poisonous or non-toxic materials |
 
+----
+
+* **{{{Problem definition 1.4}}}**  
+
+----
+
+The semi-automated machine will be less weighted and the size of the machine 4*3(feet). The cost of the machine will be 4000rs and it work continuously, machine will throughs the 5 balls per minute it is made by non-poisons or non-toxic materials. 
 
 ----
 
@@ -85,11 +110,36 @@ Design of the semi-automatic table tennis launcher machine will be transportable
     Table 1.5
 | SI.no | Functions |
 | 01. | Store the ball |
-| 02. | Ball releasing |
-| 03. | Indicate the ball passing |
-| 04. | Machine can detect the different angles |
+| 02. | Indicate the ball passing |
+| 04. | Machine can detect the different angles and different pitches |
 | 05. | Rotation speed |
-| 06. | Launching distance |
 
 ----
 
+* **{{{Problem definition 1.5}}}**  
+
+----
+
+The machine will stores the ball in containers and indicates the balls passing and it also detects the different angles and different pitches, it shows
+the rotation speed of the ball.
+
+----
+
+**2. Conceptual Design And Products **
+
+----
+
+//2.1 Establishing Functions// 
+----
+Table 1
+
+----
+
+| SI.no | Functions |
+| 01. | Stores the ball in the container |
+| 02. | Ball releasing |
+| 03. | Indicates the ball passing |
+| 04. | While launching ball LED glows |
+| 05. | Speed Variation |
+| 06. | Rotation speed | 
+| 07. | Launching distance | 
