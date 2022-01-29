@@ -18,13 +18,14 @@
 | 01. | Should the machine be automatic or manual | The machine should be the automatic | Objective |
 | 02. | Machine user should be friendly | Yes | Objective | 
 | 03. | Machine should be portable or fixed | Machine should be portable | Objective |
-| 04. | Coast of the machine | Within 4000rs | Constraints |
-| 05. | What should be the size of the machine | it is 4*3(feet) | Constraints |
+| 04. | Cost of the machine | Within 4000rs | Constraints |
+| 05. | What should be the size of the machine | It is 4*3(feet) | Constraints |
 | 06. | On what will it works |  EV | Constraints |
 | 07. | How much ball it contains in the container | Maximum 8 to 10 | Objective |
 | 08. | What type of the indicator wants when balls over in the container | Buzzer/Red light | Function |
-| 09. | what should be the weight of the machine | It should be less than 4kg | Constraints |
+| 09. | What should be the weight of the machine | It should be less than 4kg | Constraints |
 | 10. | What should be the color of the machine | It should be the multicolor | Constraints |
+| 11. | What is the distance of the ball will launch | It should be launch 5 to 10 meter | Constraints |
                                    
 
 ----
@@ -52,7 +53,7 @@
 | 01. | The machine should be automatic | 
 | 02. | It should be friendly |
 | 03. | The machine should be easily carried and transportable |
-
+| 04. | Launching distance of the ball should be 5 to 10 meters |
 
 ----
 
@@ -78,9 +79,12 @@
 ----
     Table 1.5
 | SI.no | Functions |
-| 01. | Indicate the process when ball is overed |
-| 02. | Machine can through the ball with different speed |
-| 03. | Machine can detect the different angles |
+| 01. | Store the ball |
+| 02. | Ball releasing |
+| 03. | Indicate the ball passing |
+| 04. | Machine can detect the different angles |
+| 05. | Rotation speed |
+| 06. | Launching distance |
 
 ----
 
