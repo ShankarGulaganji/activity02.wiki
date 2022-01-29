@@ -4,7 +4,7 @@
 
 * **Need Statement**:
 
-              //The owner needs to tell that the customer wants a machine like who wants to learn to play table tennis without coach he/she have to practice alone by using the "Table Tennis Automatic Launcher Machine". So  the owner needs to tell that I need "Automatic Table Tennis Launcher Machine". //
+              //PN Toys industry is interested in coming up with their new range of toys with a theme of launch or throw. Company is looking at launching or throwing automatically various items.  //
 
 
 ----
@@ -26,7 +26,10 @@
 | 09. | What should be the weight of the machine | It should be less than 4kg | Constraints |
 | 10. | What should be the color of the machine | It should be the multicolor | Constraints |
 | 11. | What is the distance of the ball will launch | It should be launch 5 to 10 meter | Constraints |
-                                   
+| 12. | Ball will launch in different angles and different pitches or not | Yes, the ball will launch in different angles and different pitches | Function | 
+
+{{{Problem Definition}}}
+  "The machine will be semi-automatic table tennis launcher machine. Machine will be used friendly and it should be transportable. The machine should cost up to 4000rs and it also launch the ball in different angles and different pitches and it also involve the sensor why because it should also indicate the when ball is overed."                                    
 
 ----
 
@@ -40,7 +43,9 @@
 | 03. | Cost of the machine | Machine can be prepared by less budget |
 | 04. | No. of balls throughs | The machine should be through 5 Balls per minute |
 | 05. | Materials to be used | Light weighted and Non-toxic materials |
-
+ 
+{{{Problem definition 1.2}}}
+Design of the semi-automatic table tennis launcher machine will be transportable and  it is eco-friendly, it will work for 10 times and the machine will cost up to 4000rs and it will throughs 5 balls per minutes. Machine should be done by lighted weighted non-toxic materials.
 
 ----
 
